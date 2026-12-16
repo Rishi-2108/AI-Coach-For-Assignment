@@ -127,7 +127,9 @@ Return clear Markdown with headings. Keep it useful and specific.`;
       analysis: completion.choices[0]?.message?.content || "No analysis was returned.",
       moveCount: game.moves.length,
       headers: game.headers,
-      note: "This first version uses LLM-based instructional review, not Stockfish engine evaluations."
+      moves: game.moves,
+      finalFen: game.finalFen,
+      note: "This review is LLM-generated instructional guidance, not Stockfish engine evaluation. Candidate moments are not verified blunders."
     });
   } catch (error) {
     res.status(500).json({ error: error.message || "Analysis failed." });
