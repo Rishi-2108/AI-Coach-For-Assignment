@@ -86,14 +86,23 @@ function renderStats(games) {
   const decided = wins + draws + losses;
   const winRate = decided ? Math.round(wins / decided * 100) : 0;
   const stats = [
-    ["Games reviewed", games.length, "Recent public games"],
+    ["Games loaded", games.length, "Recent public games"],
     ["Wins", wins, "In this sample"],
     ["Draws", draws, "In this sample"],
-    ["Win rate", `${winRate}%`, "Wins ÷ loaded games"]
+    ["Win rate", `${winRate}%`, "Wins ÷ decided games"]
   ];
   document.querySelector("#stats-grid").innerHTML = stats.map(([label,value,note]) =>
     `<article class="stat-card"><span>${label}</span><strong>${value}</strong><small>${note}</small></article>`
   ).join("");
+  const safeTotal = decided || 1;
+  const winPct = Math.round(wins / safeTotal * 100);
+  const drawPct = Math.round(draws / safeTotal * 100);
+  const lossPct = Math.max(0, 100 - winPct - drawPct);
+  document.querySelector("#outcome-caption").textContent = `${decided} decisive results`;
+  document.querySelector("#outcome-chart").innerHTML = `
+    <div class="bar-segment win-segment" style="width:${winPct}%"></div>
+    <div class="bar-segment draw-segment" style="width:${drawPct}%"></div>
+    <div class="bar-segment loss-segment" style="width:${lossPct}%"></div>`;
 }
 
 async function reviewGame(game) {
