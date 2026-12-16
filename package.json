@@ -1,0 +1,17 @@
+{
+  "name": "ai-chess-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An AI-powered chess coach using Chess.com public games and an LLM.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  }
+}
