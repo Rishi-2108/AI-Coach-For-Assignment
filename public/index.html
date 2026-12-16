@@ -3,41 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Review your Chess.com games with an AI chess coach.">
-  <title>AI Chess Coach</title>
+  <meta name="description" content="Review Chess.com games with an interactive AI chess coach.">
+  <title>ChessCoach — Game Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="/">♞ <span>Chess<span class="accent">Coach</span></span></a>
-    <span class="top-note">YOUR PERSONAL GAME REVIEW</span>
+    <div class="top-actions"><span class="live-dot"></span><span>PERSONAL GAME STUDIO</span></div>
   </header>
   <main class="shell">
     <section class="hero">
-      <div class="eyebrow">PLAY · LEARN · IMPROVE</div>
-      <h1>Turn every game into<br><span class="accent">a lesson.</span></h1>
-      <p>Connect your public Chess.com games and get clear, practical feedback to help you improve.</p>
+      <div class="eyebrow">PLAY · REVIEW · IMPROVE</div>
+      <h1>Your games.<br><span class="accent">Your next level.</span></h1>
+      <p>Explore your recent Chess.com games, replay every move, and turn AI feedback into a practical training plan.</p>
       <form id="player-form" class="search-form">
         <label class="sr-only" for="username">Chess.com username</label>
-        <input id="username" name="username" placeholder="Enter Chess.com username" autocomplete="off" required>
-        <button type="submit">Find my games <span>→</span></button>
+        <span class="search-icon">⌕</span>
+        <input id="username" name="username" placeholder="Enter a Chess.com username" autocomplete="off" required>
+        <button type="submit">Load games <span>→</span></button>
       </form>
-      <p class="hint">Uses public Chess.com game data. No Chess.com password needed.</p>
+      <p class="hint">Public Chess.com games only · No password required</p>
     </section>
+
     <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="dashboard" class="dashboard hidden">
+      <div class="welcome-row">
+        <div><div class="eyebrow">PLAYER OVERVIEW</div><h2 id="player-title">Your performance</h2></div>
+        <span id="game-count" class="count"></span>
+      </div>
+      <div id="stats-grid" class="stats-grid"></div>
+    </section>
+
     <section id="player-section" class="player-section hidden">
       <div class="section-heading">
-        <div><div class="eyebrow">GAME LIBRARY</div><h2 id="player-title">Recent games</h2></div>
-        <span id="game-count" class="count"></span>
+        <div><div class="eyebrow">GAME LIBRARY</div><h2>Recent games</h2></div>
+        <span class="subtle">Select a game to open the analysis studio</span>
       </div>
       <div id="games" class="games"></div>
     </section>
+
     <section id="analysis-section" class="analysis-section hidden">
-      <div class="section-heading"><div><div class="eyebrow">COACH'S REVIEW</div><h2>Game insights</h2></div></div>
-      <div id="analysis-note" class="notice"></div>
-      <article id="analysis" class="analysis-card"></article>
+      <div class="section-heading">
+        <div><div class="eyebrow">INTERACTIVE REVIEW</div><h2 id="review-title">Game analysis</h2></div>
+        <span id="analysis-note" class="notice"></span>
+      </div>
+      <div class="studio-grid">
+        <article class="panel board-panel">
+          <div class="board-topline"><div><span class="eyebrow">BOARD REPLAY</span><h3 id="board-caption">Starting position</h3></div><span id="move-counter" class="move-counter">0 / 0</span></div>
+          <div id="chessboard" class="chessboard" aria-label="Chessboard"></div>
+          <div class="board-controls">
+            <button id="first-move" class="icon-button" type="button" aria-label="Go to start">|◀</button>
+            <button id="prev-move" class="icon-button" type="button" aria-label="Previous move">‹</button>
+            <button id="next-move" class="icon-button primary-control" type="button" aria-label="Next move">›</button>
+            <button id="last-move" class="icon-button" type="button" aria-label="Go to end">▶|</button>
+          </div>
+          <div class="move-list-heading"><span>MOVE LIST</span><span>Choose a move to replay</span></div>
+          <div id="move-list" class="move-list"></div>
+        </article>
+
+        <aside class="panel coach-panel">
+          <div class="coach-heading"><div class="coach-avatar">♞</div><div><span class="eyebrow">AI CHESS COACH</span><h3>Game insights</h3></div></div>
+          <div id="analysis" class="analysis-card"><div class="empty-state">Choose a recent game and select “Review with AI” to receive coaching feedback.</div></div>
+        </aside>
+      </div>
+      <div class="section-heading moments-heading"><div><div class="eyebrow">UNDERSTAND THE GAME</div><h2>Review highlights</h2></div></div>
+      <div id="highlights" class="highlights-grid"></div>
     </section>
-    <footer>Built as an educational project · AI feedback is not a substitute for chess-engine analysis.</footer>
+    <footer>Built as an educational project · AI suggestions are learning aids, not engine-verified evaluations.</footer>
   </main>
   <script src="/app.js" type="module"></script>
 </body>
