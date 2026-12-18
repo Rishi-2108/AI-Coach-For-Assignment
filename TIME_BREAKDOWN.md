@@ -22,4 +22,3 @@ The remaining time was allocated to connecting the Chess.com Published Data API,
 
 The project was developed as a lightweight full-stack application, with the goal of delivering a functional AI chess coaching experience while keeping the architecture straightforward and maintainable.
 
-> **Accuracy note:** Treat this breakdown as an estimate unless you tracked the time precisely. If the assignment asks for actual time spent, adjust the phase allocations and total to reflect your real working time, including time spent using AI tools.
