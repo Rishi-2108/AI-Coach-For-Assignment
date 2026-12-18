@@ -2,7 +2,7 @@
 
 An educational web application that retrieves a player's recent public games from the Chess.com Published Data API and turns a selected game into an interactive review studio with AI-generated coaching notes.
 
-## Live Demo
+## Live Application
 
 **[Launch AI Chess Coach](https://ai-coach-for-assignment.onrender.com)**
 
@@ -93,17 +93,8 @@ The project is intentionally a single Node.js web service to keep deployment sim
 - Add automated tests, rate limiting, caching, and an exportable study plan.
 - Add persistent player history and longer-term performance trends.
 
-## AI Usage and Agent Transcripts
-
-See [AI_USAGE.md](AI_USAGE.md) for the disclosure of how AI assistance was used, developer review responsibilities, and the assignment's agent-transcript requirement.
-
-## Submission Documents
-
-- [Submission notes](SUBMISSION_NOTES.md)
-- [Time breakdown](TIME_BREAKDOWN.md)
 
 ## Data and Privacy
 
 The app uses publicly available Chess.com game data and sends the selected PGN to the configured LLM provider for analysis.
 
-Do not submit private information in game metadata. Review the relevant provider terms before using this with other people's games.
