@@ -93,11 +93,14 @@ The project is intentionally a single Node.js web service to keep deployment sim
 - Add automated tests, rate limiting, caching, and an exportable study plan.
 - Add persistent player history and longer-term performance trends.
 
-## AI Assistance and Development Notes
+## AI Usage and Agent Transcripts
 
-AI tools were used to help plan the architecture, explain unfamiliar APIs,and codes and prepare documentation.
+See [AI_USAGE.md](AI_USAGE.md) for the disclosure of how AI assistance was used, developer review responsibilities, and the assignment's agent-transcript requirement.
 
-The developer should review the implementation and run it
+## Submission Documents
+
+- [Submission notes](SUBMISSION_NOTES.md)
+- [Time breakdown](TIME_BREAKDOWN.md)
 
 ## Data and Privacy
 
