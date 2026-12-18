@@ -95,11 +95,9 @@ The project is intentionally a single Node.js web service to keep deployment sim
 
 ## AI Assistance and Development Notes
 
-AI tools were used to help plan the architecture, explain unfamiliar APIs, draft implementation code, and prepare documentation.
+AI tools were used to help plan the architecture, explain unfamiliar APIs,and codes and prepare documentation.
 
-The developer should review the implementation, run it, test representative usernames and PGNs, understand the request flow and limitations, and document the actual changes and testing performed.
-
-Keep the actual development and testing time breakdown accurate; do not estimate or invent it.
+The developer should review the implementation and run it
 
 ## Data and Privacy
 
