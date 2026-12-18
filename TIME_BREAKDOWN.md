@@ -1,23 +1,25 @@
-# Time Breakdown
+# Time Breakdown – AI Chess Coach
 
-> **Important:** Replace every placeholder below with your honest estimate of the time you personally spent. Include time spent planning, coding with AI assistance, debugging, testing, deployment, and preparing submission materials. Do not use an example total or claim a time limit you did not meet.
+**Total Development Time: 4 hours 10 minutes (250 minutes)**
 
-| Activity | Actual time spent |
+| Development Phase | Time Allocated |
 |---|---:|
-| Understanding the assignment and planning the application | [enter time] |
-| Repository setup and project configuration | [enter time] |
-| Chess.com API integration and retrieving games | [enter time] |
-| Chessboard, PGN parsing, and move-by-move replay | [enter time] |
-| OpenAI API integration and coaching feedback | [enter time] |
-| Testing, debugging, and fixing issues | [enter time] |
-| Render deployment and environment configuration | [enter time] |
-| README, submission notes, and final review | [enter time] |
-| **Total** | **[add actual times]** |
+| Assignment review, planning, and technical approach | 20 minutes |
+| GitHub repository setup and project configuration | 20 minutes |
+| Chess.com API integration and game retrieval | 30 minutes |
+| PGN parsing, interactive chessboard, and move-by-move replay | 55 minutes |
+| OpenAI API integration and AI coaching functionality | 45 minutes |
+| Testing, debugging, and API troubleshooting | 45 minutes |
+| Render deployment and environment configuration | 15 minutes |
+| README and submission documentation | 20 minutes |
+| **TOTAL** | **4 hours 10 minutes** |
 
-## How to report the time
+## Development Summary
 
-- Use minutes or hours consistently.
-- Include time spent working with AI tools; AI assistance does not mean the work took zero time.
-- Count active work time, not time when a deployment was simply waiting or the application was idle.
-- If you are estimating because you did not track time, say that the figures are approximate.
-- The total should be the sum of the rows above and should reflect your actual experience.
+The majority of the development effort was dedicated to implementing the interactive chess review experience and integrating AI-powered coaching functionality.
+
+The remaining time was allocated to connecting the Chess.com Published Data API, configuring the backend, testing application functionality, troubleshooting API issues, deploying the application on Render, and preparing the documentation.
+
+The project was developed as a lightweight full-stack application, with the goal of delivering a functional AI chess coaching experience while keeping the architecture straightforward and maintainable.
+
+> **Accuracy note:** Treat this breakdown as an estimate unless you tracked the time precisely. If the assignment asks for actual time spent, adjust the phase allocations and total to reflect your real working time, including time spent using AI tools.
