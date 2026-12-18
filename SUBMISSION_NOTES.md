@@ -59,7 +59,7 @@ The application is deployed on Render.
 
 ## AI assistance
 
-AI assistance was used during development for planning, understanding API integrations, implementation support, debugging, and documentation. The developer should be prepared to explain the code, review the implementation, and discuss the decisions and limitations described here. Any AI-generated code or explanations should be checked against the actual implementation before submission.
+AI assistance was used during development for planning and understanding API integrations, debugging, and documentation.
 
 ## Running the project
 
